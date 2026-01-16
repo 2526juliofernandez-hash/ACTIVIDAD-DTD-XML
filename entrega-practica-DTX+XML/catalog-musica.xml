@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE musica SYSTEM "Catalag-musica.dtd">
+
+<Catalag_musica>
+
+    <llista_artites>
+      <artista id="a1">
+         <nom>Artist Sense Infoc</nom>
+      </artista>
+
+
+      <artista id="a2">
+         <nom>Artista Amb Pais</nom>
+         <pais>Espanya</pais>
+      </artista>
+
+      <artista id="a3">
+         <nom>Artista Amb Genere</nom>
+         <Genere>Rock</Genere>
+      </artista>
+
+      <artista id="a4">
+         <nom>Artist Conplet </nom>
+         <pais>Regne Unit</pais>
+         <genere>Pop</genere>
+      </artista>
+ </llista_artites>
+
+ <llista_albunes>
+     <album id="al1">
+        <titol>Primer Album</titol>
+        <any>2020</any>
+
+        <artistes>
+           <artita_ref ref="a1"/>
+           <artita_ref ref="a2"/>
+        </artistes>
+     </album>
+
+     <album id="al2">
+        <titol>Segon Album</titol>
+        <any>2022</any>
+
+        <artistes>
+           <artita_ref ref="a3"/>
+           <artita_ref ref="a4"/>
+        </artistes>
+     </album>
+ </llista_albunes>
+
+
+ <Llistes_recomendacio_album>
+     <recomendacio ref="al1"/>
+     <recomendacio ref="al2"/>
+ </Llistes_recomendacio_album>
+</Catalag-musica>
+
+

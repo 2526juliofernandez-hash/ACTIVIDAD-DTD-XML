@@ -1,0 +1,28 @@
+<!ELEMENT joc (titol, companyia, plataforma, anyLlançament, modesJoc, personatges, regions)>
+
+<!ELEMENT titol (#PCDATA)>
+<!ELEMENT companyia (#PCDATA)>
+<!ELEMENT plataforma (#PCDATA)>
+<!ELEMENT anyLlançament (#PCDATA)>
+
+<!ELEMENT modesJoc (mode+)>
+<!ELEMENT mode (#PCDATA)>
+<!ATTLIST mode 
+              Principal CDATA #REQUIERED>
+
+
+
+<!ELEMENT personatges (personatges+)>
+<!ELEMENT personatge (nom)>
+<!ATTLIST personatge
+          tipus CDATA #REQUIERED
+          JUGABLE CDATA #REQUIERED>
+
+<!ELEMENT nom (#PCDATA)>
+
+<!ELEMENT regions (regio+)>
+<|ELEMENT regio (nom, nota?)>
+<!ATTLIST regio 
+          clima CDATA #REQUIERED>
+
+<!ELEMENT nota (#PCDATA)>
